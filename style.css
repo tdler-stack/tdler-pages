@@ -1,0 +1,18 @@
+/* Bewusst eine Datei, ohne Framework: Diese Seiten müssen jahrelang ohne
+   Pflege erreichbar bleiben. Je weniger Abhängigkeiten, desto besser. */
+:root{--bg:#0f1720;--surface:#1b2733;--text:#fff;--muted:#c3d0db;--accent:#ffc53d;--border:#3d4d5c;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{width:min(720px,100%);margin:auto;padding:28px 22px 64px}
+a{color:var(--accent)}
+h1{font-size:clamp(2rem,6vw,2.8rem);letter-spacing:-.02em;margin:0 0 6px}
+h2{font-size:1.05rem;margin:32px 0 10px;color:var(--accent)}
+h3{font-size:.98rem;margin:22px 0 6px}
+.lead{color:var(--muted);margin:0 0 34px}
+.back{display:inline-block;font-weight:800;text-decoration:none;margin-bottom:22px}
+.back:hover{text-decoration:underline}
+ul{padding-inline-start:20px}
+li{margin-bottom:6px}
+nav{margin-top:44px;padding-top:20px;border-top:1px solid var(--border);font-weight:700}
+nav a{margin-inline-end:18px}
+footer{color:var(--muted);font-size:.85rem;margin-top:34px}
